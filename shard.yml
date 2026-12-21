@@ -1,0 +1,10 @@
+name: ara3458
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Houseplants Soil Mixer — mixes soil for houseplants by volume: compost, drainage material, base soil and cost (ARA 3458, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3458:
+    main: src/main.cr
